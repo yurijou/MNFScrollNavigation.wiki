@@ -1,10 +1,12 @@
-Confidence WalletAPP is a convenient online Flower ordering Internet application, developed by our team.
+INANCE CHANGE ADVISORY LIMITED, pursuant to the User Service Agreement (the "Agreement"), provides users with qr code collection services supporting various third-party payment methods (the "Service"). This Agreement shall have contractual effect between the Franchisee (" You "or the" Merchant ") and INANCE CHANGE ADVISORY LIMITED.
+
+Confidence WalletAPP is a user-supported Internet application developed by our FINANCE CHANGE ADVISORY LIMITED.
 
 Please read and abide by the Confidence WalletAPP User Registration Service Agreement (the "Agreement"), especially the Privacy Terms and disclaimers. Unless you have read and accept all terms of this Agreement, you are not authorized to download, install or use the Software and related services. You may voluntarily cancel or stop using the Services provided by Confidence WalletAPP, and by using the Services, you are deemed to have read and agreed to be bound by this Agreement.
 
 Article 1 Declaration of Rights
 
-1.1. All intellectual property rights in the Software, and all information content related to the Software, including but not limited to text representations and their combinations, ICONS, graphics, images, charts, colors, interface designs, layout frames, related data, additional programs, printed materials or electronic documents, are owned by the Confidence Wallet Team. All are protected by copyright law, international copyright treaties and other intellectual property laws and regulations
+1.1. All intellectual property rights in the Software, and all information content related to the Software, including but not limited to text representations and their combinations, ICONS, graphics, images, charts, colors, interface designs, layout frames, related data, additional programs, printed materials or electronic documents, are owned by the FINANCE CHANGE ADVISORY LIMITED Team. All are protected by copyright law, international copyright treaties and other intellectual property laws and regulations
 
 Article 2 Scope of License
 
@@ -18,9 +20,9 @@ Article 3 Limitation of rights
 
 3.2. Component Segmentation: This Software product is licensed as a single product, and users shall not separate parts for any purpose.
 
-3.3. Individual Authorization: Any commercial sale, copying and distribution, including but not limited to software sales, pre-installation and bundling, shall be subject to written authorization and permission from the Confidence Wallet Team.
+3.3. Individual Authorization: Any commercial sale, copying and distribution, including but not limited to software sales, pre-installation and bundling, shall be subject to written authorization and permission from the FINANCE CHANGE ADVISORY LIMITED Team.
 
-3.4. Reserved Rights: All other rights not expressly authorized by this Agreement shall remain the property of the Confidence Wallet Team, and users shall obtain the written consent of the Confidence Wallet Team before using any other rights.
+3.4. Reserved Rights: All other rights not expressly authorized by this Agreement shall remain the property of the FINANCE CHANGE ADVISORY LIMITED Team, and users shall obtain the written consent of the FINANCE CHANGE ADVISORY LIMITED Team before using any other rights.
 
 Article 4 User Instructions
 
@@ -28,9 +30,9 @@ Article 4 User Instructions
 
 4.2. The software is only applicable to Android and iPhone operating systems of various versions. If users want to give up using the software for any reason after installing the software, they can delete the software by using the deletion methods provided by each system.
 
-4.3. The software is supported by the Confidence Wallet team.
+4.3. The software is supported by the FINANCE CHANGE ADVISORY LIMITED Team.
 
-4.4. Modification and Upgrade of the Software: The Confidence Wallet Team reserves the right to provide users with modified and upgraded versions of the Software at any time. Software upgrades and updates will generate corresponding data traffic charges, which will be charged by the carrier.
+4.4. Modification and Upgrade of the Software: The FINANCE CHANGE ADVISORY LIMITED Team reserves the right to provide users with modified and upgraded versions of the Software at any time. Software upgrades and updates will generate corresponding data traffic charges, which will be charged by the carrier.
 
 4.5. The software does not contain any malicious code aimed at destroying user data and obtaining user privacy information, does not contain any functional code for monitoring and monitoring user devices, does not collect user personal files, documents and other information, and does not leak user privacy.
 
@@ -54,15 +56,15 @@ Article 4 User Instructions
 
 · 4.6.9 Any other behavior that endangers the security of computer information network.
 
-4.7. For the Software products downloaded from sites not designated by the Confidence Wallet Team and obtained from media not distributed by the Confidence Wallet Team, The Confidence Wallet team cannot guarantee that the software is not infected with computer viruses, disguised Trojan horses or hacker software. The use of such software may lead to unpredictable risks. Users are advised not to download, install or use it easily. The Confidence Wallet Team does not accept any legal liability arising out of this.
+4.7. For the Software products downloaded from sites not designated by the FINANCE CHANGE ADVISORY LIMITED Team and obtained from media not distributed by the FINANCE CHANGE ADVISORY LIMITED Team, The FINANCE CHANGE ADVISORY LIMITED Team cannot guarantee that the software is not infected with computer viruses, disguised Trojan horses or hacker software. The use of such software may lead to unpredictable risks. Users are advised not to download, install or use it easily. The FINANCE CHANGE ADVISORY LIMITED Team does not accept any legal liability arising out of this.
 
 4.8. Privacy protection
 
 4.9. In order to better improve the product experience, and continue to provide the best service for mobile users. Confidence WalletAPP collects and uses your device and other related information in a manner that does not involve the user's privacy:
 
-4.10. The Confidence Wallet team has formulated strict processing rules and security protection measures for users' uploaded information to ensure that users' information is not collected beyond the purpose and scope, the uploaded information is safe, and the uploaded information is not abused. The Confidence Wallet Team will not provide users' uploaded files and information to any third party except with the express consent of users and as expressly required by law.
+4.10. The FINANCE CHANGE ADVISORY LIMITED Team has formulated strict processing rules and security protection measures for users' uploaded information to ensure that users' information is not collected beyond the purpose and scope, the uploaded information is safe, and the uploaded information is not abused. The FINANCE CHANGE ADVISORY LIMITED Team will not provide users' uploaded files and information to any third party except with the express consent of users and as expressly required by law.
 
-4.11. The Confidence Wallet team formulated the following four privacy protection principles to guide us to deal with problems related to user privacy and user information in products:
+4.11. The FINANCE CHANGE ADVISORY LIMITED Team formulated the following four privacy protection principles to guide us to deal with problems related to user privacy and user information in products:
 
 · 4.11.1 Use the information collected by us to provide users with valuable products and services.
 
@@ -72,22 +74,22 @@ Article 4 User Instructions
 
 Article 5 Disclaimer and limitation of liability
 
-5.1. Users acknowledge that they are aware of all the functions of the Software and the operations necessary for the Confidence Wallet team to implement the functions of the Software, and that they voluntarily choose to use the Software and related services according to their own needs. Risks and consequences arising from the use of the Software and related services shall be entirely borne by them. The Confidence Wallet Team accepts no responsibility.
+5.1. Users acknowledge that they are aware of all the functions of the Software and the operations necessary for the FINANCE CHANGE ADVISORY LIMITED Team to implement the functions of the Software, and that they voluntarily choose to use the Software and related services according to their own needs. Risks and consequences arising from the use of the Software and related services shall be entirely borne by them. The FINANCE CHANGE ADVISORY LIMITED Team accepts no responsibility.
 
-5.2. The software has been tested in detail, but it cannot be guaranteed that it is fully compatible with all software and hardware systems or that it is completely error-free. If incompatibilities or software bugs occur, users can call the Confidence Wallet team to report the situation. If the compatibility problem cannot be resolved, you can delete the software.
+5.2. The software has been tested in detail, but it cannot be guaranteed that it is fully compatible with all software and hardware systems or that it is completely error-free. If incompatibilities or software bugs occur, users can call the FINANCE CHANGE ADVISORY LIMITED Team to report the situation. If the compatibility problem cannot be resolved, you can delete the software.
 
-5.3. To the maximum extent permitted by applicable law, the Confidence Wallet Team shall not be liable for any damages or risks arising from the use or inability to use the Software, including but not limited to direct or indirect personal damages, loss of business profits, interruption of trade, loss of business information or any other economic losses.
+5.3. To the maximum extent permitted by applicable law, the FINANCE CHANGE ADVISORY LIMITED Team shall not be liable for any damages or risks arising from the use or inability to use the Software, including but not limited to direct or indirect personal damages, loss of business profits, interruption of trade, loss of business information or any other economic losses.
 
-5.4. The Confidence Wallet Team shall not be liable for any loss caused by failure of telecommunications system or Internet network, computer failure or virus, damage or loss of information, computer system problems or any other force majeure.
+5.4. The FINANCE CHANGE ADVISORY LIMITED Team shall not be liable for any loss caused by failure of telecommunications system or Internet network, computer failure or virus, damage or loss of information, computer system problems or any other force majeure.
 
-5.5. Users violate the provisions of this Agreement and cause damage to the Confidence Wallet Team. The Confidence Wallet Team reserves the right to take actions including, but not limited to, discontinuing the license, discontinuing the service, restricting use, and taking legal action.
+5.5. Users violate the provisions of this Agreement and cause damage to the FINANCE CHANGE ADVISORY LIMITED Team. The FINANCE CHANGE ADVISORY LIMITED Team reserves the right to take actions including, but not limited to, discontinuing the license, discontinuing the service, restricting use, and taking legal action.
 
 Article 6 Other Provisions
 
 6.1. If any provision of this Agreement is invalid or unenforceable in whole or in part for any reason whatsoever, or violates any applicable law, such provision shall be deemed deleted, but the remaining provisions of this Agreement shall remain valid and binding.
 
-6.2. The Confidence Wallet Team reserves the right to amend this Agreement from time to time in light of changes in relevant laws and regulations, as well as adjustments to the Company's operating conditions and business strategies. The revised agreement will be posted on the Confidence Wallet team website with the new version of the software. In case of disputes, the latest version of the agreement shall prevail. If users do not agree with the modified content, they can delete the software by themselves. If users continue to use the Software, it is deemed that you accept the changes in this Agreement.
+6.2. The FINANCE CHANGE ADVISORY LIMITED Team reserves the right to amend this Agreement from time to time in light of changes in relevant laws and regulations, as well as adjustments to the Company's operating conditions and business strategies. The revised agreement will be posted on the FINANCE CHANGE ADVISORY LIMITED Team website with the new version of the software. In case of disputes, the latest version of the agreement shall prevail. If users do not agree with the modified content, they can delete the software by themselves. If users continue to use the Software, it is deemed that you accept the changes in this Agreement.
 
-6.3 The Confidence Wallet Team reserves the right to interpret and modify this Agreement to the fullest extent permitted by law.
+6.3 The FINANCE CHANGE ADVISORY LIMITED Team reserves the right to interpret and modify this Agreement to the fullest extent permitted by law.
 
-6.4 The Company shall have the right to unilaterally change the content of this Agreement at any time and make such change public by way of announcement on the Service application platform (including website and/or wireless client) without prior notice. If you continue to use the Service after the content of this Agreement is changed, it means that you have fully read, understood and accepted the amended content of the Agreement and will use the Service in accordance with the amended content of the Agreement. If you do not agree to the content of the revised Agreement, you shall stop using the Service. Notices, announcements and statements of the Service application Platform shall also be deemed as part of this Agreement.
+6.4 The FINANCE CHANGE ADVISORY LIMITED shall have the right to unilaterally change the content of this Agreement at any time and make such change public by way of announcement on the Service application platform (including website and/or wireless client) without prior notice. If you continue to use the Service after the content of this Agreement is changed, it means that you have fully read, understood and accepted the amended content of the Agreement and will use the Service in accordance with the amended content of the Agreement. If you do not agree to the content of the revised Agreement, you shall stop using the Service. Notices, announcements and statements of the Service application Platform shall also be deemed as part of this Agreement.
